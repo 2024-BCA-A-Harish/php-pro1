@@ -5,6 +5,18 @@
     <title>Product Discount Calculator</title>
     <link rel="stylesheet" type="text/css" href="main.css" />
 </head>
+<?php
+$product_description=$_POST['product_description'];
+$list_price=$_POST['list_price'];
+$list_price_formatted=$_POST['list_price'];
+$discount_percent=$_POST['discount_percent'];
+$discount_percent_formatted=$_POST['discount_percent'];
+
+$discount=$list_price*($discount_percent/100);
+$subtotal=$list_price-$discount
+ 
+
+?>
 <body>
     <div id="content">
         <h1>This page is under construction</h1>
@@ -19,10 +31,10 @@
         <span><?php echo $discount_percent_formatted; ?></span><br />
 
         <label>Discount Amount:</label>
-        <span><?php echo $discount_formatted; ?></span><br />
+        <span><?php echo $discount; ?></span><br />
 
         <label>Discount Price:</label>
-        <span><?php echo $discount_price_formatted; ?></span><br />
+        <span><?php echo $subtotal; ?></span><br />
 
         <p>&nbsp;</p>
     </div>
